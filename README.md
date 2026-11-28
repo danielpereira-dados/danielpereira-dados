@@ -1,4 +1,4 @@
-# Daniel Silva Pereira
+# Daniel da Silva Pereira
 
 **Analista de Dados | Analytics Engineer** · Dados para Finanças e Auditoria · Goiânia, Brasil
 
