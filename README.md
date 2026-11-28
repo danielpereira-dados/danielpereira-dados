@@ -4,7 +4,7 @@
 
 Comecei na auditoria, conferindo perdas operacionais. Hoje construo pipelines, portais web de BI e automações que levam os dados da operação até a decisão financeira, com um filtro de auditor: se o número não fecha com o financeiro, ele não está pronto.
 
-[LinkedIn](https://www.linkedin.com/in/daniel-silva-pereira-17224219a/)
+[LinkedIn](https://www.linkedin.com/in/daniel-da-silva-pereira-17224219a/)
 
 ## Stack
 
